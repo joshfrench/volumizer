@@ -28,7 +28,7 @@ const RECIPE_PRESETS = {
     description: 'Premixed R&R powder.',
     ingredients: [
       { name: 'Water', parts: 1 },
-      { name: 'R&R Bandust 101', parts: 2 }
+      { name: 'R&R Bandust 101', parts: 2.5 }
     ]
   }
 };
